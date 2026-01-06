@@ -1,0 +1,29 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fcfcfc;
+}
+
+.brand-font {
+  font-family: "Lobster", cursive;
+}
+
+.hero-section {
+  height: 60vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1500&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.btn-add {
+  border-radius: 20px;
+}
